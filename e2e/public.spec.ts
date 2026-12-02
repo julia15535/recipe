@@ -76,7 +76,7 @@ async function expectSignature(page: Page) {
   expect(sign.bottom + 2).toBeLessThanOrEqual(ribbon ? ribbon.y : banner.bottom);
   const variable = await page.evaluate(() => parseFloat(getComputedStyle(document.documentElement).getPropertyValue("--site-header-height")) * 16);
   expect(Math.abs(banner.height - variable)).toBeLessThanOrEqual(1);
-  expect(await page.evaluate(() => document.fonts.check("32px 'Great Vibes'", "Юлианы Yuliana"))).toBe(true);
+  expect(await page.evaluate(() => document.fonts.check("32px 'Great Vibes'", "Юлианы Iuliana"))).toBe(true);
 }
 
 test.describe("публичный сайт", () => {
@@ -226,7 +226,7 @@ test.describe("публичный сайт", () => {
       expect(await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth)).toBeLessThanOrEqual(0);
       const banner = page.getByRole("banner");
       const [name, search] = [
-        await banner.getByRole("link", { name: /^(Книга рецептов Юлианы|Recipe Book Yuliana's)$/ }).boundingBox(),
+        await banner.getByRole("link", { name: /^(Книга рецептов Юлианы|Recipe Book Iuliana's)$/ }).boundingBox(),
         await banner.getByRole("link", { name: /^(Поиск|Search)$/ }).boundingBox(),
       ];
       if (!name || !search) throw new Error("нет названия или лупы");
@@ -245,7 +245,7 @@ test.describe("публичный сайт", () => {
         expect(result.violations.map((v) => `${v.id}: ${v.nodes.length}`), `${path} ${width}`).toEqual([]);
       }
     }
-    await expect(page.locator("[data-logo-signature]")).toHaveText("Yuliana's");
+    await expect(page.locator("[data-logo-signature]")).toHaveText("Iuliana's");
   });
 
   test("иконка во вкладке: свой рисунок (SVG) и запасные ICO и значок для телефона", async ({ page, request }) => {
