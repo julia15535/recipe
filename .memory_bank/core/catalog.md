@@ -3,7 +3,7 @@ tier: 1
 topic: catalog
 scope: Каталог — категории по типу блюда, подкатегории, теги, правка из админки
 tier2: ../domain/catalog-structure.md
-updated: 2026-10-06
+updated: 2026-12-02
 importance: high
 source: _intake/_processed/brief/product-decisions-2026-10-01.md
 status: draft

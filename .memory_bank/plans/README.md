@@ -37,7 +37,7 @@ draft → in_progress → completed → перенос в completed_plans/
 
 | slug | Название | status | created | updated |
 |------|----------|--------|---------|---------|
-| _(нет активных планов)_ | | | | |
+| logo-signature-iuliana | Подпись логотипа на /en — «Iuliana's» вместо «Yuliana's» | partial | 2026-12-02 | 2026-12-02 |
 <!-- GENERATED:plans-registry END -->
 
 > Шаблон нового плана — `_template.md`. Реестр регенерирует аудит — руками не правим.

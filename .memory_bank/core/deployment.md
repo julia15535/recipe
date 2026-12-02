@@ -8,8 +8,8 @@ importance: high
 source: manual
 status: working
 source_of_truth: supporting
-last_verified: 2026-10-03
-review_after: 2026-10-29
+last_verified: 2026-12-02
+review_after: 2027-03-02
 ---
 
 # Деплой и прод — Tier 1 сводка (ADR-0014)
