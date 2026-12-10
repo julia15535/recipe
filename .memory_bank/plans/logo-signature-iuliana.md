@@ -4,11 +4,11 @@ slug: logo-signature-iuliana
 title: Подпись логотипа на /en — «Iuliana's» вместо «Yuliana's»
 status: partial
 created: 2026-12-02
-updated: 2026-12-02
+updated: 2026-12-10
 completed:
 pause_reason: подпись в проде и проверена (22a32ae, владелец «а все ок»); гейт памяти не «чисто» — после обновления project-state 10 сводок core LAGGING (не сверялись с октября), сверка — отдельный объём
-resume_trigger: сверить 10 сводок verify (лучше на common — запас лимита) → audit «чисто» → completed
-review_after: 2026-12-09
+resume_trigger: ответ владельца «да» на сверку 10 сводок (TG 53, 69; лучше на common) → audit «чисто» → completed
+review_after: 2026-12-23
 ---
 
 ## Цель
